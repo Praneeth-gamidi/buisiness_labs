@@ -1,0 +1,24 @@
+# Tenant-specific configuration
+# Business-specific values live here, not in code
+
+name: "Business Labs"
+sitemap_url: "https://support.brilliantdirectories.com/support/sitemap.xml"
+
+# Email tone and voice
+email:
+  tone: "professional and friendly"
+  greeting: "Hi"
+  sign_off: "Best regards"
+  company_name: "Business Labs"
+
+# Policies
+policies:
+  refund_policy: "Refunds are processed within 5-7 business days."
+  support_hours: "9 AM - 5 PM EST, Monday through Friday"
+  escalation_contact: "support@businesslabs.com"
+
+# Rates for Task 3 (scoping)
+rates:
+  hourly_rate_low: 50
+  hourly_rate_high: 100
+  minimum_project_hours: 5

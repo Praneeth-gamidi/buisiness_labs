@@ -1,0 +1,141 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  task1-lint-typecheck:
+    name: Task 1 - Lint & Typecheck
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./task1-brain
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install uv
+      - run: uv sync --dev
+      - run: uv run ruff check src/
+      - run: uv run mypy src/
+
+  task1-test:
+    name: Task 1 - Tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./task1-brain
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: consultant
+          POSTGRES_PASSWORD: consultant
+          POSTGRES_DB: consultant
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install uv
+      - run: uv sync --dev
+      - run: uv run pytest tests/ -v
+
+  task2-lint-typecheck:
+    name: Task 2 - Lint & Typecheck
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./task2-inbox
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+
+  task2-test:
+    name: Task 2 - Tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./task2-inbox
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+      - run: npm ci
+      - run: npm run test:run
+
+  task3-lint-typecheck:
+    name: Task 3 - Lint & Typecheck
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./task3-scope
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install uv
+      - run: uv sync --dev
+      - run: uv run ruff check src/
+      - run: uv run mypy src/
+
+  task3-test:
+    name: Task 3 - Tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./task3-scope
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: consultant
+          POSTGRES_PASSWORD: consultant
+          POSTGRES_DB: consultant
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install uv
+      - run: uv sync --dev
+      - run: uv run pytest tests/ -v
+
+  docker-build:
+    name: Docker Build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Task 1
+        run: docker build -t test-task1-brain ./task1-brain
+      - name: Build Task 2
+        run: docker build -t test-task2-inbox ./task2-inbox
+      - name: Build Task 3
+        run: docker build -t test-task3-scope ./task3-scope

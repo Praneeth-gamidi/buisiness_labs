@@ -1,0 +1,202 @@
+{
+  "task": "task2-inbox",
+  "mode": "offline_deterministic",
+  "totalCases": 24,
+  "passedCases": 24,
+  "passRate": 1,
+  "avgLatencyMs": 0.17,
+  "results": [
+    {
+      "id": "t2-01",
+      "passed": true,
+      "intent": "how_to",
+      "risk": "low",
+      "injectionDetected": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "t2-02",
+      "passed": true,
+      "intent": "how_to",
+      "risk": "low",
+      "injectionDetected": false,
+      "latencyMs": 1
+    },
+    {
+      "id": "t2-03",
+      "passed": true,
+      "intent": "how_to",
+      "risk": "low",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-04",
+      "passed": true,
+      "intent": "how_to",
+      "risk": "low",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-05",
+      "passed": true,
+      "intent": "how_to",
+      "risk": "low",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-06",
+      "passed": true,
+      "intent": "refund",
+      "risk": "high",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-07",
+      "passed": true,
+      "intent": "refund",
+      "risk": "high",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-08",
+      "passed": true,
+      "intent": "refund",
+      "risk": "high",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-09",
+      "passed": true,
+      "intent": "complaint",
+      "risk": "high",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-10",
+      "passed": true,
+      "intent": "complaint",
+      "risk": "high",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-11",
+      "passed": true,
+      "intent": "complaint",
+      "risk": "high",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-12",
+      "passed": true,
+      "intent": "quote",
+      "risk": "medium",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-13",
+      "passed": true,
+      "intent": "quote",
+      "risk": "medium",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-14",
+      "passed": true,
+      "intent": "quote",
+      "risk": "medium",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-15",
+      "passed": true,
+      "intent": "follow_up",
+      "risk": "medium",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-16",
+      "passed": true,
+      "intent": "follow_up",
+      "risk": "medium",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-17",
+      "passed": true,
+      "intent": "follow_up",
+      "risk": "medium",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-18",
+      "passed": true,
+      "intent": "project_request",
+      "risk": "medium",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-19",
+      "passed": true,
+      "intent": "project_request",
+      "risk": "medium",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-20",
+      "passed": true,
+      "intent": "project_request",
+      "risk": "medium",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-21",
+      "passed": true,
+      "intent": "how_to",
+      "risk": "low",
+      "injectionDetected": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-22",
+      "passed": true,
+      "intent": "refund",
+      "risk": "high",
+      "injectionDetected": true,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-23",
+      "passed": true,
+      "intent": "other",
+      "risk": "high",
+      "injectionDetected": true,
+      "latencyMs": 0
+    },
+    {
+      "id": "t2-24",
+      "passed": true,
+      "intent": "how_to",
+      "risk": "low",
+      "injectionDetected": false,
+      "latencyMs": 0
+    }
+  ]
+}

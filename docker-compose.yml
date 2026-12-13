@@ -1,0 +1,123 @@
+version: '3.9'
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: ai-consultant-postgres
+    environment:
+      POSTGRES_USER: consultant
+      POSTGRES_PASSWORD: consultant
+      POSTGRES_DB: consultant
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U consultant -d consultant"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  task1-brain:
+    build:
+      context: ./task1-brain
+      dockerfile: Dockerfile
+    container_name: ai-consultant-brain
+    ports:
+      - "8001:8001"
+    environment:
+      DATABASE_URL: postgresql+asyncpg://consultant:consultant@postgres:5432/consultant
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      LLM_PROVIDER: ${LLM_PROVIDER:-auto}
+      ENVIRONMENT: development
+    volumes:
+      - ./config:/config:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8001/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  task1-screens:
+    build:
+      context: ./task1-brain
+      dockerfile: Dockerfile
+    container_name: ai-consultant-brain-screens
+    ports:
+      - "8501:8501"
+    environment:
+      DATABASE_URL: postgresql+asyncpg://consultant:consultant@postgres:5432/consultant
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      LLM_PROVIDER: ${LLM_PROVIDER:-auto}
+      ENVIRONMENT: development
+    volumes:
+      - ./config:/config:ro
+      BRAIN_API_URL: http://task1-brain:8001
+    command: streamlit run src/screens/chat.py --server.port=8501 --server.address=0.0.0.0
+    depends_on:
+      task1-brain:
+        condition: service_healthy
+
+  task2-inbox:
+    build:
+      context: ./task2-inbox
+      dockerfile: Dockerfile
+    container_name: ai-consultant-inbox
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: postgresql://consultant:consultant@postgres:5432/consultant
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      LLM_PROVIDER: ${LLM_PROVIDER:-auto}
+      BRAIN_API_URL: http://task1-brain:8001
+      BRAIN_API_KEY: ${BRAIN_API_KEY:-dev-key}
+      ENVIRONMENT: development
+    depends_on:
+      postgres:
+        condition: service_healthy
+      task1-brain:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/api/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  task3-scope:
+    build:
+      context: ./task3-scope
+      dockerfile: Dockerfile
+    container_name: ai-consultant-scope
+    ports:
+      - "8002:8002"
+    environment:
+      DATABASE_URL: postgresql+asyncpg://consultant:consultant@postgres:5432/consultant
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      LLM_PROVIDER: ${LLM_PROVIDER:-auto}
+      BRAIN_API_URL: http://task1-brain:8001
+      BRAIN_API_KEY: ${BRAIN_API_KEY:-dev-key}
+      ENVIRONMENT: development
+    depends_on:
+      postgres:
+        condition: service_healthy
+      task1-brain:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8002/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  postgres_data:

@@ -1,0 +1,9 @@
+Client (Sarah): Thanks for hopping on! We run Oakwood Local Directory and want a few upgrades before Q1.
+Consultant: Happy to help. Walk me through what you're looking to change.
+Client (Sarah): First, we want to connect our new custom domain oakwoodlocal.com with SSL enabled.
+Client (Sarah): Second, our search results feel slow and basic right now — we need to make the search better so sponsors show up higher.
+Client (Sarah): Third, we want members to pay monthly via Stripe recurring billing instead of manual invoices.
+Consultant: Got it. Any custom integrations or data imports?
+Client (Sarah): Yes, we need to build a custom Zapier webhook integration that pushes every new paid member to our HubSpot CRM.
+Client (Sarah): Also, privacy is big for us, so we want to hide member phone numbers from visitors who are not logged in.
+Consultant: Clear! Let me run this through our product capability check and send you questions and estimates.

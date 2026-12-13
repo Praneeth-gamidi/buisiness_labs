@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+.env.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.db
+task1-brain/data/
+task1-brain/.checkpoints/
+task3-scope/data/*.db
+
+# Node / Next.js
+node_modules/
+.next/
+dist/
+task2-inbox/data/inbox_state.json
+
+# OS
+.DS_Store
+Thumbs.db

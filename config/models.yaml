@@ -1,0 +1,51 @@
+# Model configuration
+# Model IDs come from config, never hardcoded
+
+# Primary Claude model IDs (used when ANTHROPIC_API_KEY is set)
+models:
+  # For fast, cheap operations (classification, extraction)
+  fast:
+    id: "claude-haiku-5-5"
+    max_tokens: 1024
+
+  # For standard operations (answers, drafting)
+  standard:
+    id: "claude-sonnet-5-5"
+    max_tokens: 4096
+
+  # For complex operations (vision, complex reasoning)
+  complex:
+    id: "claude-opus-5-5"
+    max_tokens: 4096
+
+# Optional Groq fallback model IDs (used when GROQ_API_KEY is set without ANTHROPIC_API_KEY)
+groq_models:
+  fast:
+    id: "openai/gpt-oss-20b"
+    max_tokens: 1024
+  standard:
+    id: "openai/gpt-oss-120b"
+    max_tokens: 4096
+  complex:
+    id: "qwen/qwen3.8-27b"
+    max_tokens: 4096
+
+# Task-specific model assignments
+task_assignments:
+  task1:
+    search: "fast"
+    answer: "standard"
+    vision: "complex"
+    extraction: "standard"
+
+  task2:
+    classify: "fast"
+    draft: "standard"
+    extract_lesson: "standard"
+
+  task3:
+    chunk: "fast"
+    questions: "standard"
+    check_task1: "fast"
+    scope: "standard"
+    proposal: "standard"

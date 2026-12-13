@@ -1,0 +1,22 @@
+[
+  {"id":"t3-01","type":"scoping","transcript":"Client: We need to connect our custom domain with SSL enabled.","expectBuiltIn":true,"expectQuestions":false},
+  {"id":"t3-02","type":"scoping","transcript":"Client: Please make the search better and faster for visitors.","expectBuiltIn":false,"expectQuestions":true},
+  {"id":"t3-03","type":"scoping","transcript":"Client: Enable Stripe recurring billing for gold members.","expectBuiltIn":true,"expectQuestions":false},
+  {"id":"t3-04","type":"scoping","transcript":"Client: Build a custom Zapier webhook integration to sync invoices to HubSpot.","expectBuiltIn":false,"expectQuestions":true},
+  {"id":"t3-05","type":"scoping","transcript":"Client: Hide member phone numbers from logged-out visitors.","expectBuiltIn":true,"expectQuestions":false},
+  {"id":"t3-06","type":"scoping","transcript":"Client: Migrate 12,000 WordPress listings from CSV with 301 redirects.","expectBuiltIn":false,"expectQuestions":true},
+  {"id":"t3-07","type":"scoping","transcript":"Client: Add Google reCAPTCHA to member signup forms.","expectBuiltIn":true,"expectQuestions":false},
+  {"id":"t3-08","type":"scoping","transcript":"Client: Build a custom multi-vendor booking calendar with split payouts.","expectBuiltIn":false,"expectQuestions":false},
+  {"id":"t3-09","type":"scoping","transcript":"Client: Improve our homepage design so it looks cleaner and more modern.","expectBuiltIn":false,"expectQuestions":true},
+  {"id":"t3-10","type":"scoping","transcript":"Client: Configure Search Results Priority so featured listings appear on top.","expectBuiltIn":true,"expectQuestions":false},
+  {"id":"t3-11","type":"scoping","transcript":"Client: Set up 30% Black Friday promo coupon codes for monthly plans.","expectBuiltIn":true,"expectQuestions":false},
+  {"id":"t3-12","type":"scoping","transcript":"Client: Build a custom SAML Okta SSO integration for enterprise teams.","expectBuiltIn":false,"expectQuestions":false},
+  {"id":"t3-13","type":"scoping","transcript":"Client: Add a required GDPR consent checkbox to lead forms.","expectBuiltIn":true,"expectQuestions":false},
+  {"id":"t3-14","type":"scoping","transcript":"Client: Build a custom mobile push notification service for iOS and Android.","expectBuiltIn":false,"expectQuestions":false},
+  {"id":"t3-15","type":"scoping","transcript":"Client: Turn off automatic star reviews on all member profiles.","expectBuiltIn":true,"expectQuestions":false},
+  {"id":"t3-16","type":"scoping","transcript":"Client: Restrict blog publishing to admins only on the Free plan.","expectBuiltIn":true,"expectQuestions":false},
+  {"id":"t3-17","type":"scoping","transcript":"Client: Enable recurring events on our practitioner calendar.","expectBuiltIn":true,"expectQuestions":false},
+  {"id":"t3-18","type":"scoping","transcript":"Client: Connect our Salesforce CRM via two-way API sync.","expectBuiltIn":false,"expectQuestions":true},
+  {"id":"t3-19","type":"scoping","transcript":"Client: Export all paid members to CSV for finance reporting.","expectBuiltIn":true,"expectQuestions":false},
+  {"id":"t3-20","type":"scoping","transcript":"Client: Optimize the checkout flow so it feels smoother.","expectBuiltIn":false,"expectQuestions":true}
+]

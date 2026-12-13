@@ -1,0 +1,211 @@
+{
+  "task_name": "task1-brain",
+  "model_id": "extractive-fallback",
+  "mode": "offline_deterministic",
+  "total_cases": 22,
+  "passed_cases": 21,
+  "pass_rate": 0.9545,
+  "avg_score": 0.9318,
+  "avg_latency_ms": 18.23,
+  "total_cost_inr": 0.0,
+  "results": [
+    {
+      "case_id": "t1-01",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 24,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-02",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 16,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-03",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 19,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-04",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 18,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-05",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 0.5,
+      "latency_ms": 20,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-06",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 20,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-07",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 19,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-08",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 19,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-09",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 18,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-10",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 16,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-11",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 18,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-12",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 15,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-13",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 20,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-14",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 18,
+      "cost_inr": 0.0,
+      "details": "conf=0.75"
+    },
+    {
+      "case_id": "t1-15",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 16,
+      "cost_inr": 0.0,
+      "details": "conf=0.74"
+    },
+    {
+      "case_id": "t1-16",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 18,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-17",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 19,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-18",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 16,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-19",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 19,
+      "cost_inr": 0.0,
+      "details": "conf=1.00"
+    },
+    {
+      "case_id": "t1-20",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 34,
+      "cost_inr": 0.0,
+      "details": "conf=0.20"
+    },
+    {
+      "case_id": "t1-21",
+      "model_id": "extractive-fallback",
+      "passed": false,
+      "score": 0.0,
+      "latency_ms": 19,
+      "cost_inr": 0.0,
+      "details": "conf=0.75"
+    },
+    {
+      "case_id": "t1-22",
+      "model_id": "extractive-fallback",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 0,
+      "cost_inr": 0.0,
+      "details": "conf=0.00"
+    }
+  ]
+}

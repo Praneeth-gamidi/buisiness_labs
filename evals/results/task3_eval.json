@@ -1,0 +1,193 @@
+{
+  "task_name": "task3-scope",
+  "model_id": "deterministic-agents",
+  "mode": "offline_deterministic",
+  "total_cases": 20,
+  "passed_cases": 19,
+  "pass_rate": 0.95,
+  "avg_score": 0.95,
+  "avg_latency_ms": 28.35,
+  "total_cost_inr": 0.0,
+  "results": [
+    {
+      "case_id": "t3-01",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 43,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=True"
+    },
+    {
+      "case_id": "t3-02",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 26,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=False"
+    },
+    {
+      "case_id": "t3-03",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 27,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=True"
+    },
+    {
+      "case_id": "t3-04",
+      "model_id": "deterministic-agents",
+      "passed": false,
+      "score": 0.0,
+      "latency_ms": 30,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=False"
+    },
+    {
+      "case_id": "t3-05",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 23,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=True"
+    },
+    {
+      "case_id": "t3-06",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 32,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=False"
+    },
+    {
+      "case_id": "t3-07",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 29,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=True"
+    },
+    {
+      "case_id": "t3-08",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 27,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=False"
+    },
+    {
+      "case_id": "t3-09",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 23,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=False"
+    },
+    {
+      "case_id": "t3-10",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 28,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=True"
+    },
+    {
+      "case_id": "t3-11",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 30,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=True"
+    },
+    {
+      "case_id": "t3-12",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 24,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=False"
+    },
+    {
+      "case_id": "t3-13",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 27,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=True"
+    },
+    {
+      "case_id": "t3-14",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 23,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=False"
+    },
+    {
+      "case_id": "t3-15",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 31,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=True"
+    },
+    {
+      "case_id": "t3-16",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 30,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=True"
+    },
+    {
+      "case_id": "t3-17",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 35,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=True"
+    },
+    {
+      "case_id": "t3-18",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 33,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=False"
+    },
+    {
+      "case_id": "t3-19",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 24,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=True"
+    },
+    {
+      "case_id": "t3-20",
+      "model_id": "deterministic-agents",
+      "passed": true,
+      "score": 1.0,
+      "latency_ms": 22,
+      "cost_inr": 0.0,
+      "details": "items=1, builtin=False"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Client (Sarah): Hey again! After reviewing the v1 scope with my co-founder, we want to adjust a few things.
+Consultant: Sure, what changed since our last call?
+Client (Sarah): First, we decided to drop the custom Zapier webhook integration for HubSpot — we'll handle CRM exports manually for now.
+Client (Sarah): Second, we still need the custom domain with SSL and Stripe recurring billing, plus hiding phone numbers for logged-out visitors.
+Client (Sarah): Third, for search, we don't just want sponsored priority — we also want to add a custom AI semantic search bar with autocomplete filters by neighborhood.
+Client (Sarah): Oh, and one new thing: we want to build a custom mobile push notification service for iOS and Android users whenever a new deal is posted.
+Consultant: Understood — I'll update the scope, flag what falls outside the original agreed scope, and calculate the change-order quote.

@@ -1,0 +1,6 @@
+Client (Marcus): Hi team, we're CraftGuild and we have 12,000 artisan profiles currently sitting in a messy WordPress site.
+Consultant: Tell me about the migration and what else you need on launch day.
+Client (Marcus): We need to migrate all 12,000 artisan listings from WordPress CSV into the directory with 301 redirects for old URLs.
+Client (Marcus): We also want to add Google reCAPTCHA to our signup forms because bots are flooding us.
+Client (Marcus): Finally, we want to build a custom multi-vendor workshop booking calendar with split payouts to instructors.
+Consultant: Thanks Marcus, we'll check which parts are built-in settings vs custom engineering and put together the proposal.
